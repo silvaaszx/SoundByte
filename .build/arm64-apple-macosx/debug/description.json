@@ -1,0 +1,605 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.SoundByte-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/sources",
+      "importPath" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Models/AudioFile.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Models/AudioSegment.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Models/ProcessingState.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Services/AudioProcessingProtocol.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Services/AudioProcessingService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/SoundByteApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/ViewModels/AudioViewModel.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/Components/AnimatedGradientBorder.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/Components/SkeletonShimmer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/ControlPanelView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/DropZoneView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/ExportButtonView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/SegmentOverlayView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/SplashScreen.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/WaveformView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByteTests/SoundByteTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByteUITests/SoundByteUITests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByteUITests/SoundByteUITestsLaunchTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "SoundByte",
+      "moduleOutputPath" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/Modules/SoundByte.swiftmodule",
+      "objects" : [
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/ContentView.swift.o",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/AudioFile.swift.o",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/AudioSegment.swift.o",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/ProcessingState.swift.o",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/AudioProcessingProtocol.swift.o",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/AudioProcessingService.swift.o",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/SoundByteApp.swift.o",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/AudioViewModel.swift.o",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/AnimatedGradientBorder.swift.o",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/SkeletonShimmer.swift.o",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/ControlPanelView.swift.o",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/DropZoneView.swift.o",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/ExportButtonView.swift.o",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/SegmentOverlayView.swift.o",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/SplashScreen.swift.o",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/WaveformView.swift.o",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/SoundByteTests.swift.o",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/SoundByteUITests.swift.o",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/SoundByteUITestsLaunchTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "SoundByte_main",
+        "-swift-version",
+        "6",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "soundbyte"
+      ],
+      "outputFileMapPath" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/AudioFile.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/AudioSegment.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/ProcessingState.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/AudioProcessingProtocol.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/AudioProcessingService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/SoundByteApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/AudioViewModel.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/AnimatedGradientBorder.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/SkeletonShimmer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/ControlPanelView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/DropZoneView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/ExportButtonView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/SegmentOverlayView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/SplashScreen.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/WaveformView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/SoundByteTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/SoundByteUITests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/SoundByteUITestsLaunchTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/Modules/SoundByte.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/ContentView.swift",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Models/AudioFile.swift",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Models/AudioSegment.swift",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Models/ProcessingState.swift",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Services/AudioProcessingProtocol.swift",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Services/AudioProcessingService.swift",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/SoundByteApp.swift",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/ViewModels/AudioViewModel.swift",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/Components/AnimatedGradientBorder.swift",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/Components/SkeletonShimmer.swift",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/ControlPanelView.swift",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/DropZoneView.swift",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/ExportButtonView.swift",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/SegmentOverlayView.swift",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/SplashScreen.swift",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/WaveformView.swift",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByteTests/SoundByteTests.swift",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByteUITests/SoundByteUITests.swift",
+        "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByteUITests/SoundByteUITestsLaunchTests.swift"
+      ],
+      "tempsPath" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "SoundByte" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "SoundByte",
+      "-package-name",
+      "soundbyte",
+      "-c",
+      "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/ContentView.swift",
+      "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Models/AudioFile.swift",
+      "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Models/AudioSegment.swift",
+      "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Models/ProcessingState.swift",
+      "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Services/AudioProcessingProtocol.swift",
+      "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Services/AudioProcessingService.swift",
+      "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/SoundByteApp.swift",
+      "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/ViewModels/AudioViewModel.swift",
+      "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/Components/AnimatedGradientBorder.swift",
+      "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/Components/SkeletonShimmer.swift",
+      "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/ControlPanelView.swift",
+      "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/DropZoneView.swift",
+      "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/ExportButtonView.swift",
+      "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/SegmentOverlayView.swift",
+      "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/SplashScreen.swift",
+      "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/WaveformView.swift",
+      "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByteTests/SoundByteTests.swift",
+      "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByteUITests/SoundByteUITests.swift",
+      "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByteUITests/SoundByteUITestsLaunchTests.swift",
+      "-I",
+      "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "SoundByte_main",
+      "-swift-version",
+      "6",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "soundbyte",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "SoundByte" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte-entitlement.plist" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<entitlement-plist>"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<com.apple.security.get-task-allow>"
+        }
+      ],
+      "outputFilePath" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte-entitlement.plist"
+    },
+    "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Models/AudioFile.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Models/AudioSegment.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Models/ProcessingState.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Services/AudioProcessingProtocol.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Services/AudioProcessingService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/SoundByteApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/ViewModels/AudioViewModel.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/Components/AnimatedGradientBorder.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/Components/SkeletonShimmer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/ControlPanelView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/DropZoneView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/ExportButtonView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/SegmentOverlayView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/SplashScreen.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByte/Views/WaveformView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByteTests/SoundByteTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByteUITests/SoundByteUITests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/SoundByte/SoundByteUITests/SoundByteUITestsLaunchTests.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/sources"
+    },
+    "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/AnimatedGradientBorder.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/AudioFile.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/AudioProcessingProtocol.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/AudioProcessingService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/AudioSegment.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/AudioViewModel.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/ControlPanelView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/DropZoneView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/ExportButtonView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/ProcessingState.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/SegmentOverlayView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/SkeletonShimmer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/SoundByteApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/SoundByteTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/SoundByteUITests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/SoundByteUITestsLaunchTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/SplashScreen.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.build/WaveformView.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/SoundByte.product/Objects.LinkFileList"
+    },
+    "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/matheussilva/Documents/Developer2026/SoundByte/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}
