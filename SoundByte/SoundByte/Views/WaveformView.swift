@@ -8,6 +8,8 @@ struct WaveformView: View {
 
     @State private var revealProgress: CGFloat = 0
     @State private var sheenOffset: CGFloat = -1.0
+    
+    @Environment(\.accessibilityReduceMotion) var reduceMotion
 
     var body: some View {
         ZStack {
@@ -69,7 +71,7 @@ struct WaveformView: View {
             }
             .overlay {
                 // Scanning Sheen Effect
-                if !isLoading && !samples.isEmpty {
+                if !isLoading && !samples.isEmpty && !reduceMotion {
                     GeometryReader { geo in
                         Rectangle()
                             .fill(
@@ -87,6 +89,8 @@ struct WaveformView: View {
             }
             .opacity(flash ? 0.3 : 1)
             .animation(.easeInOut(duration: 0.2), value: flash)
+            .accessibilityLabel(isLoading ? "Analisando áudio" : "Forma de onda do áudio")
+            .accessibilityValue(isLoading ? "" : "Visualização de \(samples.count) amostras")
 
             // Skeleton loading overlay
             if isLoading {
@@ -109,8 +113,10 @@ struct WaveformView: View {
             revealProgress = 1
         }
         
-        withAnimation(.linear(duration: 4.0).repeatForever(autoreverses: false)) {
-            sheenOffset = 1.0
+        if !reduceMotion {
+            withAnimation(.linear(duration: 4.0).repeatForever(autoreverses: false)) {
+                sheenOffset = 1.0
+            }
         }
     }
 

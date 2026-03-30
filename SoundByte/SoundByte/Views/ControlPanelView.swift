@@ -28,14 +28,29 @@ struct ControlPanelView: View {
             Spacer()
 
             // Export
-            ExportButtonView(
-                state: viewModel.state,
-                progress: viewModel.exportProgress,
-                namespace: namespace,
-                onExport: viewModel.startExport,
-                onOpen: viewModel.openInFinder,
-                onReset: viewModel.reset
-            )
+            VStack(spacing: 12) {
+                ExportButtonView(
+                    state: viewModel.state,
+                    progress: viewModel.exportProgress,
+                    namespace: namespace,
+                    onExport: viewModel.startExport,
+                    onOpen: viewModel.openInFinder,
+                    onReset: viewModel.reset
+                )
+                
+                Button(action: {
+                    if let url = URL(string: "https://github.com/silvaaszx/SoundByte/issues") {
+                        NSWorkspace.shared.open(url)
+                    }
+                }) {
+                    Label("Suporte Técnico", systemImage: "questionmark.circle")
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                }
+                .buttonStyle(.plain)
+                .padding(.top, 4)
+                .help("Abrir página de suporte")
+            }
         }
         .padding(24)
         .frame(maxHeight: .infinity)

@@ -59,6 +59,13 @@ struct SegmentCard: View {
             RoundedRectangle(cornerRadius: 12)
                 .stroke(segment.isMarkedForCut ? Color.red.opacity(0.2) : Color.clear, lineWidth: 1)
         )
+        // Accessibility
+        .accessibilityElement(children: .contain)
+        .accessibilityLabel("\(segment.category.rawValue), de \(formatTime(segment.startTime)) a \(formatTime(segment.endTime))")
+        .accessibilityValue(segment.isMarkedForCut ? "Marcado para remoção" : "Mantido")
+        .accessibilityAddTraits(.isButton)
+        .accessibilityAction(named: "Trocar status") { onToggle() }
+        .accessibilityAction(named: "Ouvir trecho") { onPreview() }
         .animation(.spring(duration: 0.3), value: segment.isMarkedForCut)
     }
     

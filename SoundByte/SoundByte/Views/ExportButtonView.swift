@@ -114,6 +114,9 @@ struct ExportButtonView: View {
                     .fontWeight(.bold)
                     .foregroundStyle(.primary)
             }
+            .accessibilityElement(children: .combine)
+            .accessibilityLabel("Progresso da exportação")
+            .accessibilityValue("\(Int(progress * 100)) por cento")
 
             Text("Processando...")
                 .font(.subheadline)
@@ -147,6 +150,9 @@ struct ExportButtonView: View {
                         .font(.caption)
                         .foregroundStyle(.secondary)
                 }
+                .accessibilityElement(children: .combine)
+                .accessibilityLabel("Exportação concluída com sucesso")
+                .accessibilityAddTraits(.isStaticText)
             
             // "Show in Finder" style button
             HStack(spacing: 12) {

@@ -8,6 +8,8 @@ struct ContentView: View {
     @State private var isShowingPicker = false
     @State private var isAppReady = false
     @Namespace private var animationNamespace
+    
+    @Environment(\.accessibilityReduceMotion) var reduceMotion
 
     var body: some View {
         ZStack {
@@ -193,20 +195,22 @@ struct ContentView: View {
         ZStack {
             Color(nsColor: .windowBackgroundColor)
             
-            // Animated blobs for a modern "mesh" look
-            GeometryReader { geo in
-                ZStack {
-                    Circle()
-                        .fill(Color.blue.opacity(0.08))
-                        .frame(width: 600, height: 600)
-                        .blur(radius: 100)
-                        .offset(x: -200, y: -100)
-                    
-                    Circle()
-                        .fill(Color.cyan.opacity(0.06))
-                        .frame(width: 500, height: 500)
-                        .blur(radius: 80)
-                        .offset(x: geo.size.width - 300, y: geo.size.height - 300)
+            if !reduceMotion {
+                // Animated blobs for a modern "mesh" look
+                GeometryReader { geo in
+                    ZStack {
+                        Circle()
+                            .fill(Color.blue.opacity(0.08))
+                            .frame(width: 600, height: 600)
+                            .blur(radius: 100)
+                            .offset(x: -200, y: -100)
+                        
+                        Circle()
+                            .fill(Color.cyan.opacity(0.06))
+                            .frame(width: 500, height: 500)
+                            .blur(radius: 80)
+                            .offset(x: geo.size.width - 300, y: geo.size.height - 300)
+                    }
                 }
             }
         }

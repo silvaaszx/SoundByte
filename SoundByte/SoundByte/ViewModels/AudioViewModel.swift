@@ -103,6 +103,13 @@ final class AudioViewModel {
     func startExport() {
         guard let file = audioFile else { return }
         let markedSegments = segments.filter(\.isMarkedForCut)
+        
+        if markedSegments.isEmpty {
+            withAnimation(.spring(duration: 0.5)) {
+                state = .error(message: "Selecione ao menos um trecho para remover antes de exportar.")
+            }
+            return
+        }
 
         withAnimation(.easeInOut(duration: 0.4)) {
             state = .exporting(progress: 0)
