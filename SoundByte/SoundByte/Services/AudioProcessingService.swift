@@ -349,23 +349,28 @@ final class AudioProcessingService: AudioProcessingProtocol, @unchecked Sendable
     private var player: AVAudioPlayer?
 
     func playSegment(url: URL, startTime: TimeInterval, endTime: TimeInterval) async {
+        stopPlayback()
+        
         let isAccessing = url.startAccessingSecurityScopedResource()
         defer { if isAccessing { url.stopAccessingSecurityScopedResource() } }
         
         do {
-            // Using contentsOf is more memory efficient than loading into Data
             player = try AVAudioPlayer(contentsOf: url)
             player?.prepareToPlay()
             player?.currentTime = startTime
             player?.play()
             
-            // Stop after duration
             let duration = endTime - startTime
             try await Task.sleep(nanoseconds: UInt64(duration * 1_000_000_000))
-            player?.stop()
+            stopPlayback()
         } catch {
             print("Playback error: \(error)")
         }
+    }
+
+    func stopPlayback() {
+        player?.stop()
+        player = nil
     }
 }
 

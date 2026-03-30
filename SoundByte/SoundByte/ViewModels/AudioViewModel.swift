@@ -167,6 +167,7 @@ final class AudioViewModel {
     }
 
     func reset() {
+        processor.stopPlayback()
         withAnimation(.easeInOut(duration: 0.5)) {
             state = .idle
             audioFile = nil

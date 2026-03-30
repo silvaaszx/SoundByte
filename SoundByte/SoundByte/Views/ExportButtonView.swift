@@ -43,7 +43,10 @@ struct ExportButtonView: View {
     // MARK: - Subviews
 
     private var exportButton: some View {
-        Button(action: onExport) {
+        Button(action: {
+            HapticManager.play(.generic)
+            onExport()
+        }) {
             HStack(spacing: 12) {
                 Image(systemName: "waveform.and.magnifyingglass")
                     .font(.body.weight(.semibold))
@@ -140,6 +143,7 @@ struct ExportButtonView: View {
                         .foregroundColor(.green)
                         .symbolEffect(.bounce, value: state == .done)
                 }
+                .onAppear { HapticManager.play(.alignment) }
 
                 VStack(spacing: 4) {
                     Text("Concluído!")
@@ -156,7 +160,10 @@ struct ExportButtonView: View {
             
             // "Show in Finder" style button
             HStack(spacing: 12) {
-                Button(action: onOpen) { 
+                Button(action: {
+                    HapticManager.play(.generic)
+                    onOpen()
+                }) { 
                     HStack(spacing: 6) {
                         Image(systemName: "folder.fill")
                         Text("Ver no Finder")
@@ -168,7 +175,10 @@ struct ExportButtonView: View {
                 }
                 .buttonStyle(.plain)
 
-                Button(action: onReset) { 
+                Button(action: {
+                    HapticManager.play(.generic)
+                    onReset()
+                }) { 
                     HStack(spacing: 6) {
                         Image(systemName: "arrow.counterclockwise")
                         Text("Novo Áudio")
@@ -196,16 +206,20 @@ struct ExportButtonView: View {
                     .font(.headline)
                     .foregroundColor(.red)
                 
-                Text("Verifique as permissões na aba 'Signing & Capabilities' do Xcode.")
+                Text(message)
                     .font(.caption)
                     .multilineTextAlignment(.center)
                     .foregroundStyle(.secondary)
                     .padding(.horizontal)
             }
+            .onAppear { HapticManager.play(.error) }
             
-            Button("Tentar Novamente", action: onExport)
-                .buttonStyle(.bordered)
-                .controlSize(.small)
+            Button("Tentar Novamente") {
+                HapticManager.play(.generic)
+                onExport()
+            }
+            .buttonStyle(.bordered)
+            .controlSize(.small)
         }
         .frame(maxWidth: .infinity)
         .padding(.vertical, 12)

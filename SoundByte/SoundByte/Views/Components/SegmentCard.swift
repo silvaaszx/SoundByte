@@ -6,6 +6,16 @@ struct SegmentCard: View {
     let onToggle: () -> Void
     let onPreview: () -> Void
     
+    private func handleToggle() {
+        HapticManager.play(.generic)
+        onToggle()
+    }
+    
+    private func handlePreview() {
+        HapticManager.play(.generic)
+        onPreview()
+    }
+    
     var body: some View {
         HStack(spacing: 12) {
             // Category Icon
@@ -32,7 +42,7 @@ struct SegmentCard: View {
             
             // Actions
             HStack(spacing: 8) {
-                Button(action: onPreview) {
+                Button(action: handlePreview) {
                     Image(systemName: "play.fill")
                         .font(.caption)
                         .padding(6)
@@ -41,7 +51,7 @@ struct SegmentCard: View {
                 .buttonStyle(.plain)
                 .help("Ouvir trecho")
                 
-                Button(action: onToggle) {
+                Button(action: handleToggle) {
                     Image(systemName: segment.isMarkedForCut ? "scissors" : "checkmark")
                         .font(.caption.weight(.bold))
                         .padding(6)

@@ -37,6 +37,15 @@ struct ContentView: View {
         }
         .frame(minWidth: 1000, minHeight: 650)
         .background(backgroundGradient)
+        .onReceive(NotificationCenter.default.publisher(for: .openAudioFile)) { _ in
+            isShowingPicker = true
+        }
+        .onReceive(NotificationCenter.default.publisher(for: .exportAudioFile)) { _ in
+            viewModel.startExport()
+        }
+        .onReceive(NotificationCenter.default.publisher(for: .resetApp)) { _ in
+            viewModel.reset()
+        }
     }
 
     // MARK: - Main App Content
@@ -54,8 +63,10 @@ struct ContentView: View {
                 ) { result in
                     switch result {
                     case .success(let urls):
+                        HapticManager.play(.alignment)
                         viewModel.handleFileDrop(urls: urls)
                     case .failure(let error) :
+                        HapticManager.play(.error)
                         print("Erro ao selecionar arquivo: \(error.localizedDescription)")
                     }
                 }

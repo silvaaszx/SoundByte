@@ -26,4 +26,5 @@ protocol AudioProcessingProtocol: Sendable {
 
     /// Plays a specific audio segment for preview.
     func playSegment(url: URL, startTime: TimeInterval, endTime: TimeInterval) async
+    func stopPlayback()
 }
